@@ -1,4 +1,4 @@
-# Heimdall
+# Heimdall POC
 
 [![Heimdall_Banner](https://i.imgur.com/iuV8w3y.png)](https://heimdall.site)
 
